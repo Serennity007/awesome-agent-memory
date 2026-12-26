@@ -25,7 +25,7 @@ It is aimed at builders choosing a memory backend and researchers looking for ba
 
 ## The AI Builder series
 
-This list is one of six AI Builder collections, covering the layers of building AI systems from local runtimes to autonomous research:
+This list is one of eight AI Builder collections, covering the layers of building AI systems from local runtimes and protocols to autonomous research and time-series foundation models:
 
 | Collection | Focus |
 | --- | --- |
@@ -35,6 +35,8 @@ This list is one of six AI Builder collections, covering the layers of building 
 | [LLM Reasoning](https://github.com/Serennity007/awesome-llm-reasoning) | Open reasoning models, RLVR, inference-time compute and benchmarks |
 | [AI Scientists](https://github.com/Serennity007/awesome-ai-scientists) | Autonomous research systems, deep research and scientific agents |
 | [Synthetic Data](https://github.com/Serennity007/awesome-synthetic-data) | Generation, curation, open datasets and tabular/health simulation |
+| [Agent Protocols](https://github.com/Serennity007/awesome-agent-protocols) | MCP, A2A, ACP, AG-UI, AP2 specifications, SDKs and frameworks |
+| [Time Series Foundation Models](https://github.com/Serennity007/awesome-time-series-foundation-models) | Pretrained forecasters, probabilistic baselines, libraries and benchmarks |
 
 ## Contents
 
