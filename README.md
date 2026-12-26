@@ -10,7 +10,7 @@ Agents do not need a bigger prompt; they need a way to decide what to remember, 
 
 It is aimed at builders choosing a memory backend and researchers looking for baselines. Star counts are a popularity snapshot, not a quality score; inclusion means the project is public, relevant to agent memory and useful as a starting point.
 
-**Snapshot 2026-12-26** · **29 entries** · **4 sections** · **21 GitHub repositories**
+**Snapshot 2026-12-26** · **33 entries** · **4 sections** · **25 GitHub repositories**
 
 ## Pick by constraint
 
@@ -22,6 +22,19 @@ It is aimed at builders choosing a memory backend and researchers looking for ba
 | Local-first Markdown notes shared with an AI coding tool | [Basic Memory](https://github.com/basicmachines-co/basic-memory) |
 | A research baseline for self-organizing memory | [A-Mem](https://github.com/agiresearch/A-mem) |
 | A benchmark for long-term assistant memory | [LongMemEval](https://github.com/xiaowu0162/LongMemEval) |
+
+## The AI Builder series
+
+This list is one of six AI Builder collections, covering the layers of building AI systems from local runtimes to autonomous research:
+
+| Collection | Focus |
+| --- | --- |
+| [Agent Memory](https://github.com/Serennity007/awesome-agent-memory) | Memory layers, temporal graphs, benchmarks and papers |
+| [Agent Evals](https://github.com/Serennity007/awesome-agent-evals) | Agent benchmarks, evaluation frameworks and observability |
+| [Local AI](https://github.com/Serennity007/awesome-local-ai) | Inference runtimes, desktop apps, on-device deployment and local tuning |
+| [LLM Reasoning](https://github.com/Serennity007/awesome-llm-reasoning) | Open reasoning models, RLVR, inference-time compute and benchmarks |
+| [AI Scientists](https://github.com/Serennity007/awesome-ai-scientists) | Autonomous research systems, deep research and scientific agents |
+| [Synthetic Data](https://github.com/Serennity007/awesome-synthetic-data) | Generation, curation, open datasets and tabular/health simulation |
 
 ## Contents
 
@@ -52,6 +65,9 @@ Projects that own the memory lifecycle — extraction, storage, update and retri
 | [Motorhead](https://github.com/getmetal/motorhead) | Memory and information-retrieval server for LLM applications; a compact early entrant in the standalone memory-service category. | 916 |
 | [Redis Agent Memory Server](https://github.com/redis/agent-memory-server) | Redis-backed working and long-term memory service with vector search, configurable extraction and both REST and MCP interfaces. | 331 |
 | [memsearch](https://github.com/zilliztech/memsearch) | Persistent memory layer for coding agents such as Claude Code and Codex, stored as Markdown and indexed with Milvus. | 3.1k |
+| [Hindsight](https://github.com/hindsightai/hindsight) | Agent memory system that learns from experience and organizes retained knowledge so agents improve across tasks. | 76.5k |
+| [Memori](https://github.com/MemoriLabs/Memori) | LLM-agnostic memory infrastructure that turns agent execution and conversations into structured, persistent state for production systems. | 19.0k |
+| [OpenMemory](https://github.com/mem0ai/openmemory) | CLI and TUI for carrying local coding-agent sessions and memory across tools such as Claude Code, Codex and OpenCode. | 116 |
 
 ## Retrieval substrates
 
@@ -72,6 +88,7 @@ Use these to measure recall, temporal reasoning, knowledge updates and refusal t
 | [LoCoMo](https://github.com/snap-research/locomo) | Evaluating very long-term conversational memory of LLM agents through multi-session dialogue and question answering. | 1.3k |
 | [LongMemEval](https://github.com/xiaowu0162/LongMemEval) | ICLR 2025 benchmark for long-term interactive memory in chat assistants, covering extraction, multi-session reasoning, temporal reasoning, updates and abstention. | 1.3k |
 | [MemoryAgentBench](https://github.com/HUST-AI-HYZ/MemoryAgentBench) | Evaluates memory in LLM agents through incremental multi-turn interactions rather than static one-shot document retrieval. | 501 |
+| [Agent Memory Benchmark (Hindsight)](https://github.com/hindsightai/agent-memory-benchmark) | Open benchmark for comparing agent-memory systems on retention and recall tasks; inspect task design and scoring code before citing rankings. | 184 |
 
 ## Foundational papers
 

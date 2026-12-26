@@ -10,7 +10,7 @@ Agent 缺的往往不是更长的提示词，而是一套能决定记住什么�
 
 面向正在选记忆后端的工程师，以及需要基线的研究者。Star 数只是 2026-12-26 的热度快照，不代表质量；收录标准是公开可访问、与 Agent 记忆直接相关、可作为动手起点。
 
-**快照日期 2026-12-26** · **29 个条目** · **4 个分节** · **21 个 GitHub 仓库**
+**快照日期 2026-12-26** · **33 个条目** · **4 个分节** · **25 个 GitHub 仓库**
 
 ## 按约束选型
 
@@ -22,6 +22,19 @@ Agent 缺的往往不是更长的提示词，而是一套能决定记住什么�
 | 本地优先、让 AI 读写 Markdown 笔记 | [Basic Memory](https://github.com/basicmachines-co/basic-memory) |
 | 研究可自组织记忆的基线 | [A-Mem](https://github.com/agiresearch/A-mem) |
 | 评估助手的长期记忆 | [LongMemEval](https://github.com/xiaowu0162/LongMemEval) |
+
+## AI Builder 系列
+
+本清单是 AI Builder 六个合集之一，从本地运行到自主科研，覆盖构建 AI 系统的主要层：
+
+| 合集 | 关注点 |
+| --- | --- |
+| [Agent 记忆](https://github.com/Serennity007/awesome-agent-memory) | 记忆层、时序图谱、基准与论文 |
+| [Agent 评测](https://github.com/Serennity007/awesome-agent-evals) | Agent 基准、评测框架与可观测性工具 |
+| [本地 AI](https://github.com/Serennity007/awesome-local-ai) | 推理运行时、桌面应用、端侧部署与本地微调 |
+| [LLM 推理](https://github.com/Serennity007/awesome-llm-reasoning) | 开源推理模型、RLVR 后训练、推理时计算与基准 |
+| [AI 科学家](https://github.com/Serennity007/awesome-ai-scientists) | 自主科研系统、深度研究与科研 Agent |
+| [合成数据](https://github.com/Serennity007/awesome-synthetic-data) | 数据生成、治理、开放数据集与表格/医疗模拟 |
 
 ## 目录
 
@@ -52,6 +65,9 @@ Agent 缺的往往不是更长的提示词，而是一套能决定记住什么�
 | [Motorhead](https://github.com/getmetal/motorhead) | 面向 LLM 应用的记忆与信息检索服务器；独立记忆服务赛道的早期轻量项目。 | 916 |
 | [Redis Agent Memory Server](https://github.com/redis/agent-memory-server) | 基于 Redis 的工作记忆与长期记忆服务，支持向量检索、可配置抽取，提供 REST 与 MCP 接口。 | 331 |
 | [memsearch](https://github.com/zilliztech/memsearch) | 面向 Claude Code、Codex 等编码 Agent 的持久记忆层，以 Markdown 存储并用 Milvus 建索引。 | 3.1k |
+| [Hindsight](https://github.com/hindsightai/hindsight) | 从经验中学习并组织已保留知识的 Agent 记忆系统，让 Agent 能跨任务改进。 | 76.5k |
+| [Memori](https://github.com/MemoriLabs/Memori) | 模型无关的记忆基础设施，把 Agent 执行过程与对话转为结构化、持久化的生产状态。 | 19.0k |
+| [OpenMemory](https://github.com/mem0ai/openmemory) | 在 Claude Code、Codex、OpenCode 等编码 Agent 之间迁移会话与记忆的 CLI 和 TUI。 | 116 |
 
 ## 检索底座
 
@@ -72,6 +88,7 @@ Agent 缺的往往不是更长的提示词，而是一套能决定记住什么�
 | [LoCoMo](https://github.com/snap-research/locomo) | 通过多会话对话与问答评估 LLM Agent 的超长期对话记忆。 | 1.3k |
 | [LongMemEval](https://github.com/xiaowu0162/LongMemEval) | ICLR 2025 的聊天助手长期交互记忆基准，覆盖信息抽取、多会话推理、时序推理、知识更新与拒答。 | 1.3k |
 | [MemoryAgentBench](https://github.com/HUST-AI-HYZ/MemoryAgentBench) | 通过增量式多轮交互评估 LLM Agent 记忆，而非静态一次性文档检索。 | 501 |
+| [Agent Memory Benchmark (Hindsight)](https://github.com/hindsightai/agent-memory-benchmark) | 比较不同 Agent 记忆系统保持与召回能力的开放基准；引用排名前先读任务设计与评分代码。 | 184 |
 
 ## 基础论文
 
