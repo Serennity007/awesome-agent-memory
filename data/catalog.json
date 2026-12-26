@@ -1,0 +1,104 @@
+{
+  "repo": "awesome-agent-memory",
+  "title": "Awesome Agent Memory",
+  "tagline_en": "A practical map of memory layers, knowledge graphs, benchmarks and papers for LLM agents.",
+  "tagline_zh": "给 LLM Agent 的记忆层、知识图谱、基准与论文实用地图。",
+  "updated": "2026-12-26",
+  "intro_en": [
+    "Agents do not need a bigger prompt; they need a way to decide what to remember, what to retrieve, what to update and what to forget. This list maps the open-source projects and research that make those decisions explicit.",
+    "It is aimed at builders choosing a memory backend and researchers looking for baselines. Star counts are a popularity snapshot, not a quality score; inclusion means the project is public, relevant to agent memory and useful as a starting point."
+  ],
+  "intro_zh": [
+    "Agent 缺的往往不是更长的提示词，而是一套能决定记住什么、检索什么、何时更新、何时遗忘的机制。这份清单梳理把这些决策显式化的开源项目与研究。",
+    "面向正在选记忆后端的工程师，以及需要基线的研究者。Star 数只是 2026-12-26 的热度快照，不代表质量；收录标准是公开可访问、与 Agent 记忆直接相关、可作为动手起点。"
+  ],
+  "principles_en": [
+    "Memory is not RAG with a new name: look for write policies, consolidation, conflict handling and forgetting.",
+    "Prefer systems that let you inspect stored state. A memory layer you cannot audit is a liability.",
+    "Evaluate on multi-session workloads (LoCoMo, LongMemEval, MemoryAgentBench); single-turn retrieval scores miss updates and abstention.",
+    "Check the license, deployment model and data gravity before adopting a managed service."
+  ],
+  "principles_zh": [
+    "记忆不是换个名字的 RAG：重点看写入策略、整合、冲突处理和遗忘机制。",
+    "优先选能直接检查已存状态的系统；不可审计的记忆层是负债。",
+    "用多会话基准评估（LoCoMo、LongMemEval、MemoryAgentBench）；单轮检索分看不到更新与拒答能力。",
+    "采用托管服务前先核对许可证、部署模式和数据的落点。"
+  ],
+  "contributing_en": "Open a PR with one project per change. Add the canonical repository URL, a one-sentence description of what it does for memory (not marketing copy), and why it is distinct from an entry already here.",
+  "contributing_zh": "每个 PR 只加一个项目。给出规范仓库地址、一句说明它具体解决什么记忆问题（不要宣传语），以及它与现有条目相比的差异。",
+  "picks": [
+    {"need_en": "A drop-in memory layer for a chat or agent app", "need_zh": "给聊天或 Agent 应用快速加一层记忆", "pick": "Mem0"},
+    {"need_en": "A stateful agent runtime with self-editing memory", "need_zh": "带可自编辑记忆的有状态 Agent 运行时", "pick": "Letta"},
+    {"need_en": "Temporal facts and changing relationships", "need_zh": "带时间变化的事实与关系", "pick": "Graphiti"},
+    {"need_en": "Local-first Markdown notes shared with an AI coding tool", "need_zh": "本地优先、让 AI 读写 Markdown 笔记", "pick": "Basic Memory"},
+    {"need_en": "A research baseline for self-organizing memory", "need_zh": "研究可自组织记忆的基线", "pick": "A-Mem"},
+    {"need_en": "A benchmark for long-term assistant memory", "need_zh": "评估助手的长期记忆", "pick": "LongMemEval"}
+  ],
+  "sections": [
+    {
+      "id": "memory-layers",
+      "title_en": "Memory layers and frameworks",
+      "title_zh": "记忆层与框架",
+      "intro_en": "Projects that own the memory lifecycle — extraction, storage, update and retrieval — and can be dropped into an application or agent.",
+      "intro_zh": "负责记忆全生命周期（抽取、存储、更新、检索）的项目，可直接接入应用或 Agent。",
+      "items": [
+        {"name": "Mem0", "type": "repository", "url": "https://github.com/mem0ai/mem0", "stars": 70999, "desc_en": "Memory layer that extracts salient facts from conversations and retrieves them later; supports managed and self-hosted deployments, with vector and graph memory variants.", "desc_zh": "从对话中抽取显著事实供后续检索的记忆层；支持托管与自部署，提供向量和 graph 记忆变体。"},
+        {"name": "Letta", "type": "repository", "url": "https://github.com/letta-ai/letta", "stars": 25832, "desc_en": "Stateful-agent platform in the MemGPT lineage: editable memory blocks, archival memory and tool-driven self-editing.", "desc_zh": "MemGPT 一脉的有状态 Agent 平台：可编辑记忆块、归档记忆，以及由工具驱动的自编辑。"},
+        {"name": "Graphiti", "type": "repository", "url": "https://github.com/getzep/graphiti", "stars": 33933, "desc_en": "Real-time temporal knowledge graph for agent memory; tracks when facts were true as well as when they were learned.", "desc_zh": "面向 Agent 记忆的实时时序知识图谱；同时记录事实何时为真、何时被学到。"},
+        {"name": "Cognee", "type": "repository", "url": "https://github.com/topoteretes/cognee", "stars": 34185, "desc_en": "Memory engine that ingests data into a graph plus vector store, then serves context to agents through a compact API.", "desc_zh": "把数据写入图与向量存储、再通过简洁 API 向 Agent 提供上下文的记忆引擎。"},
+        {"name": "MemOS", "type": "repository", "url": "https://github.com/MemTensor/MemOS", "stars": 12707, "desc_en": "Memory operating system for LLM and agent applications with hierarchical memory, hybrid retrieval and cross-task skill reuse.", "desc_zh": "面向 LLM 与 Agent 应用的记忆操作系统，提供分层记忆、混合检索和跨任务技能复用。"},
+        {"name": "MemoryOS (BAI-LAB)", "type": "repository", "url": "https://github.com/BAI-LAB/MemoryOS", "stars": 1637, "desc_en": "Research memory OS for personalized agents; organizes short-, mid- and long-term memory and updates a user profile over time.", "desc_zh": "面向个性化 Agent 的研究型记忆 OS；组织短、中、长期记忆，并随时间维护用户画像。"},
+        {"name": "A-Mem", "type": "repository", "url": "https://github.com/agiresearch/A-mem", "stars": 1245, "desc_en": "Agentic memory that turns interactions into structured notes, links related notes and lets the memory network evolve.", "desc_zh": "将交互写成结构化笔记、连接相关笔记并让记忆网络持续演化的 Agentic Memory。"},
+        {"name": "Basic Memory", "type": "repository", "url": "https://github.com/basicmachines-co/basic-memory", "stars": 5096, "desc_en": "Local-first memory built on plain Markdown notes plus a knowledge graph, designed for AI conversations in tools such as Claude and Cursor.", "desc_zh": "基于纯 Markdown 笔记与知识图谱的本地优先记忆，面向 Claude、Cursor 等工具里的 AI 对话。"},
+        {"name": "Supermemory", "type": "repository", "url": "https://github.com/supermemoryai/supermemory", "stars": 32317, "desc_en": "Memory and context engine with a hosted API and self-hostable components; exposes memory graph and retrieval to agents.", "desc_zh": "提供托管 API 与可自部署组件的记忆及上下文引擎，向 Agent 暴露记忆图谱和检索能力。"},
+        {"name": "Memobase", "type": "repository", "url": "https://github.com/memodb-io/memobase", "stars": 2985, "desc_en": "Profile-based long-term memory service for chatbots: stores user attributes and episodic memories and injects them into prompts.", "desc_zh": "面向聊天机器人的画像式长期记忆服务：存储用户属性与情景记忆，并注入提示词。"},
+        {"name": "Memary", "type": "repository", "url": "https://github.com/kingjulio8238/Memary", "stars": 2671, "desc_en": "Open-source memory layer for autonomous agents that stores interactions in a knowledge graph and retrieves relevant context.", "desc_zh": "面向自主 Agent 的开源记忆层，把交互写入知识图谱并检索相关上下文。"},
+        {"name": "LangMem", "type": "repository", "url": "https://github.com/langchain-ai/langmem", "stars": 1831, "desc_en": "Memory primitives for LangGraph agents, including hot-path memory tools and background memory managers that extract and update memories.", "desc_zh": "面向 LangGraph Agent 的记忆原语，包含热路径记忆工具和后台抽取、更新记忆的管理器。"},
+        {"name": "Motorhead", "type": "repository", "url": "https://github.com/getmetal/motorhead", "stars": 916, "desc_en": "Memory and information-retrieval server for LLM applications; a compact early entrant in the standalone memory-service category.", "desc_zh": "面向 LLM 应用的记忆与信息检索服务器；独立记忆服务赛道的早期轻量项目。"},
+        {"name": "Redis Agent Memory Server", "type": "repository", "url": "https://github.com/redis/agent-memory-server", "stars": 331, "desc_en": "Redis-backed working and long-term memory service with vector search, configurable extraction and both REST and MCP interfaces.", "desc_zh": "基于 Redis 的工作记忆与长期记忆服务，支持向量检索、可配置抽取，提供 REST 与 MCP 接口。"},
+        {"name": "memsearch", "type": "repository", "url": "https://github.com/zilliztech/memsearch", "stars": 3109, "desc_en": "Persistent memory layer for coding agents such as Claude Code and Codex, stored as Markdown and indexed with Milvus.", "desc_zh": "面向 Claude Code、Codex 等编码 Agent 的持久记忆层，以 Markdown 存储并用 Milvus 建索引。"}
+      ]
+    },
+    {
+      "id": "retrieval-substrates",
+      "title_en": "Retrieval substrates",
+      "title_zh": "检索底座",
+      "intro_en": "Graph and retrieval engines that are not full memory products by themselves, but are strong building blocks for long-term knowledge access.",
+      "intro_zh": "本身不是完整记忆产品，但可作为长期知识访问的强力气合与图谱检索底座。",
+      "items": [
+        {"name": "HippoRAG", "type": "repository", "url": "https://github.com/OSU-NLP-Group/HippoRAG", "stars": 4210, "desc_en": "Long-term memory for LLMs inspired by hippocampal indexing: builds a knowledge graph and retrieves with Personalized PageRank.", "desc_zh": "受海马体索引启发的 LLM 长期记忆：构建知识图谱并用 Personalized PageRank 检索。"},
+        {"name": "Microsoft GraphRAG", "type": "repository", "url": "https://github.com/microsoft/graphrag", "stars": 37384, "desc_en": "Modular graph-based RAG that extracts entities and relationships and builds community summaries over a corpus.", "desc_zh": "模块化图 RAG：从语料抽取实体和关系，并构建社区摘要。"},
+        {"name": "LightRAG", "type": "repository", "url": "https://github.com/HKUDS/LightRAG", "stars": 41329, "desc_en": "Graph-enhanced retrieval framework with entity and relation extraction; a practical substrate when you need lightweight long-term retrieval.", "desc_zh": "带实体与关系抽取的图增强检索框架；需要轻量长期检索时的实用底座。"}
+      ]
+    },
+    {
+      "id": "benchmarks",
+      "title_en": "Benchmarks",
+      "title_zh": "基准与评测",
+      "intro_en": "Use these to measure recall, temporal reasoning, knowledge updates and refusal to answer after many sessions, not just one retrieval hop.",
+      "intro_zh": "用它们评估多会话后的召回、时序推理、知识更新和拒答，而不只是单次检索命中。",
+      "items": [
+        {"name": "LoCoMo", "type": "benchmark", "url": "https://github.com/snap-research/locomo", "stars": 1324, "desc_en": "Evaluating very long-term conversational memory of LLM agents through multi-session dialogue and question answering.", "desc_zh": "通过多会话对话与问答评估 LLM Agent 的超长期对话记忆。"},
+        {"name": "LongMemEval", "type": "benchmark", "url": "https://github.com/xiaowu0162/LongMemEval", "stars": 1297, "desc_en": "ICLR 2025 benchmark for long-term interactive memory in chat assistants, covering extraction, multi-session reasoning, temporal reasoning, updates and abstention.", "desc_zh": "ICLR 2025 的聊天助手长期交互记忆基准，覆盖信息抽取、多会话推理、时序推理、知识更新与拒答。"},
+        {"name": "MemoryAgentBench", "type": "benchmark", "url": "https://github.com/HUST-AI-HYZ/MemoryAgentBench", "stars": 501, "desc_en": "Evaluates memory in LLM agents through incremental multi-turn interactions rather than static one-shot document retrieval.", "desc_zh": "通过增量式多轮交互评估 LLM Agent 记忆，而非静态一次性文档检索。"}
+      ]
+    },
+    {
+      "id": "papers",
+      "title_en": "Foundational papers",
+      "title_zh": "基础论文",
+      "intro_en": "Read these before inventing a memory policy. Links point to arXiv abstract pages; citations follow the authors’ titles.",
+      "intro_zh": "设计记忆策略前先读这些。链接指向 arXiv 摘要页，标题沿用作者原文。",
+      "items": [
+        {"name": "MemGPT: Towards LLMs as Operating Systems", "type": "paper", "url": "https://arxiv.org/abs/2310.08560", "desc_en": "Frames the LLM context window as managed memory with paging between main context and external storage; foundation for Letta.", "desc_zh": "把 LLM 上下文窗口视为可管理内存，在主上下文与外部存储间换页；Letta 的思想源头。"},
+        {"name": "MemoryBank: Enhancing Large Language Models with Long-Term Memory", "type": "paper", "url": "https://arxiv.org/abs/2305.10250", "desc_en": "Early long-term memory design for LLM companions with Ebbinghaus-style forgetting and memory updating.", "desc_zh": "早期 LLM 伙伴长期记忆设计，引入艾宾浩斯式遗忘与记忆更新。"},
+        {"name": "HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models", "type": "paper", "url": "https://arxiv.org/abs/2405.14831", "desc_en": "Connects graph indexing with personalized PageRank to emulate hippocampal memory consolidation for multi-hop retrieval.", "desc_zh": "把图索引与个性化 PageRank 结合，模拟海马体记忆巩固以支持多跳检索。"},
+        {"name": "A-MEM: Agentic Memory for LLM Agents", "type": "paper", "url": "https://arxiv.org/abs/2502.12110", "desc_en": "Dynamic memory network whose notes carry context, keywords and tags, and form links that can be reorganized later.", "desc_zh": "动态记忆网络：每条笔记携带上下文、关键词和标签，并可后续重组链接。"},
+        {"name": "Zep: A Temporal Knowledge Graph Architecture for Agent Memory", "type": "paper", "url": "https://arxiv.org/abs/2501.13956", "desc_en": "Temporally aware knowledge-graph memory architecture that separates event time from ingestion time.", "desc_zh": "时序感知的知识图谱记忆架构，区分事件发生时间与写入时间。"},
+        {"name": "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory", "type": "paper", "url": "https://arxiv.org/abs/2504.19413", "desc_en": "Extraction-and-update memory architecture with graph variant; reports accuracy, token and latency trade-offs.", "desc_zh": "带图变体的抽取—更新式记忆架构，报告了准确率、token 与延迟的权衡。"},
+        {"name": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory", "type": "paper", "url": "https://arxiv.org/abs/2410.10813", "desc_en": "Benchmark and analysis of five core long-term memory abilities for chat assistants across long interaction histories.", "desc_zh": "面向聊天助手的五项长期记忆能力基准与分析，交互历史很长。"},
+        {"name": "Evaluating Very Long-Term Conversational Memory of LLM Agents (LoCoMo)", "type": "paper", "url": "https://arxiv.org/abs/2402.17753", "desc_en": "Introduces a long-conversation benchmark and evaluates memory-augmented agents on multi-session QA and reasoning.", "desc_zh": "提出超长对话基准，评估带记忆增强的 Agent 在多会话问答与推理上的表现。"}
+      ]
+    }
+  ]
+}
